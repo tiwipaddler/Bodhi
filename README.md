@@ -27,7 +27,9 @@ pip install pandas numpy seaborn matplotlib scikit-learn
 python work.py
 ```
 
-## Results
-
+## Model Performance
+ 
+The linear regression model produced the following results on the test set:
+ 
 - RMSE: 0.8336
 - R²: 0.4441

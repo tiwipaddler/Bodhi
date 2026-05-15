@@ -1,5 +1,5 @@
 # Notes
-
+ 
 ## Most Influential Variable
-
-Looking at the regression coefficients, `size` (party size) has the highest absolute value (0.24), making it the most influential variable in predicting tip amount. `smoker` comes in second at 0.19, while `day` is the least useful at 0.007.
+ 
+`size` (party size) was the most influential variable with a coefficient of 0.24, followed by `smoker` at 0.19. Notably, `total_bill` ranked third at 0.09 — lower than expected, given that larger bills would intuitively suggest larger tips. `day` had the lowest predictive contribution at 0.007, suggesting that the day of the week has minimal bearing on tip amount when other variables are accounted for.
